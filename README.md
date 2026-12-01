@@ -13,11 +13,7 @@ The repository is organized by physical scenario, with supporting numerical chec
 The current calculations consider a quadratic inflaton potential and a scalar spectator field interacting through
 
 $$
-V(\phi,\chi)
-=
-\frac{1}{2}m_\phi^2\phi^2
-+
-\frac{1}{2}g^2\phi^2\chi^2.
+V(\phi,\chi) = \frac{1}{2}m_\phi^2\phi^2 + \frac{1}{2}g^2\phi^2\chi^2.
 $$
 
 The initial resonance strength is parametrized by
