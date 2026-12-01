@@ -84,6 +84,7 @@ The analytical treatment of particle production induced by gravitational perturb
 ### Gravitational waves from preheating
 
 - J.-F. Dufaux, A. Bergman, G. N. Felder, L. Kofman, and J.-P. Uzan, *Theory and Numerics of Gravitational Waves from Preheating after Inflation*, Phys. Rev. D **76** (2007) 123517. [arXiv:0707.0875](https://arxiv.org/abs/0707.0875).
+- D. G. Figueroa and F. Torrenti, *Gravitational wave production from preheating: parameter dependence*, JCAP **10** (2017) 057. [arXiv:1707.04533](https://arxiv.org/abs/1707.04533).
 
 ### Particle production from gravitational inhomogeneities
 
