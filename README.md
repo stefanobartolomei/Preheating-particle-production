@@ -145,3 +145,9 @@ The analytical treatment of particle production induced by gravitational perturb
 
 - R. Garani, M. Redi, and A. Tesi, *Particle production from inhomogeneities: general metric perturbations*. [arXiv:2502.12249](https://arxiv.org/abs/2502.12249).
 - M. Redi and A. Tesi, *Particle Production from Inhomogeneities: the off-shell side of gravitational waves*. [arXiv:2606.28297](https://arxiv.org/abs/2606.28297).
+
+### Software
+
+- Wolfram Research, Inc., *Mathematica*, Version 15.0,
+  Champaign, IL (2026).
+  [Website](https://www.wolfram.com/mathematica/).
