@@ -70,7 +70,7 @@ differences in the treatment of vacuum contributions.
 Backreaction calculations are diagnostic estimates: the homogeneous
 inflaton is not evolved self-consistently with the produced fluctuations.
 
-## Requirements and execution
+## Getting started
 
 The notebooks require Wolfram Mathematica (tested with
 Mathematica 15). Several calculations use parallel kernels.
