@@ -71,6 +71,57 @@ Generated `.mx` files are computational caches. Regenerate the relevant data whe
 
 The backreaction calculations are diagnostic estimates; the homogeneous inflaton is not evolved self-consistently with the produced fluctuations.
 
+## Requirements and execution
+
+The notebooks require Wolfram Mathematica. Several calculations use
+parallel kernels. Git is optional and is used only to download and
+manage the repository.
+
+### Download
+
+Clone the repository:
+
+git clone https://github.com/stefanobartolomei/Preheating-particle-production.git
+
+Alternatively, download and extract the repository ZIP from GitHub.
+
+### Run the current scenario
+
+1. Open the `Quadratic Preheating no expansion` folder.
+2. Open `Generate Mode Bank.nb` in Mathematica.
+3. Review the physical parameters, integration interval, momentum grid,
+   time sampling, and solver settings.
+4. Evaluate the notebook from the beginning to generate `BankChi.mx`.
+   Keep the bank in the scenario folder.
+5. Open `Quadratic Preheating.nb` in a fresh kernel. Use physical
+   parameters and conventions consistent with the generated bank,
+   then evaluate its sections in order.
+
+The main notebook computes the background and spectator dynamics,
+particle spectra, backreaction estimates, and gravitational sources.
+Bank generation and spectrum integrations can be computationally
+expensive.
+
+### Numerical checks
+
+The notebooks in `numerical checks` examine interpolation order,
+integration-time cutoff, and GW-spectrum prescriptions.
+
+Before running a check, confirm that its bank-loading path points to
+the generated bank and that the bank covers the required momentum
+and time ranges.
+
+### Generated data
+
+Some sections load previously saved `.mx` results when those files
+exist. After changing a calculation, move aside its affected cache
+files before rerunning, so that older results are not silently reused.
+
+Regenerate the mode bank when changing the background, mode equations,
+initial conditions, or sampling grids. Changes only to subsequent
+spectrum calculations may require recomputing those results without
+regenerating the bank.
+
 ## Related work
 
 The analytical treatment of particle production induced by gravitational perturbations is developed in [S-matrix-particle-production](https://github.com/stefanobartolomei/S-matrix-particle-production), which contains Bogoliubov coefficients, selection rules, and production kernels for fields of various spins.
