@@ -62,30 +62,6 @@ The checks assess numerical sensitivity and methodological choices.
 Their parameters and input data must match the scenario being studied.
 Additional notebooks may be included for scenario-specific calculations.
 
-## Requirements and use
-
-The notebooks require Wolfram Mathematica. Several calculations use
-parallel kernels.
-
-1. Select the scenario folder.
-2. Review its physical parameters, integration limits, and numerical settings.
-3. Generate the required mode bank using `Generate Mode Bank.nb`.
-4. Evaluate the main notebook in order, loading the corresponding bank
-   where indicated.
-5. Run the numerical checks using consistent parameters and input paths.
-
-Mode banks and other generated `.mx` files belong to a specific
-calculation. Reuse them only when their physical assumptions, parameters,
-sampling grids, and numerical conventions match the intended calculation.
-
-When changing these settings, regenerate the affected data. Cached
-spectrum results must also be recomputed when their inputs or calculation
-prescription change.
-
-Backreaction estimates diagnose the validity of the prescribed-background
-approximation; they do not constitute a self-consistent evolution of the
-background coupled to the produced fluctuations.
-
 ## Requirements and execution
 
 The notebooks require Wolfram Mathematica. Several calculations use
