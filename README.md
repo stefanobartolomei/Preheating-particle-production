@@ -48,12 +48,6 @@ The designation “without expansion” refers specifically to the
 spectator-mode approximation. Expansion is retained in the homogeneous
 inflaton evolution.
 
-The resonance strength is parametrized by
-
-$$
-Q=\frac{g^2\phi_{\mathrm{in}}^2}{4m_\phi^2}.
-$$
-
 ### Notebook organization
 
 The available scenario is contained in
@@ -78,9 +72,8 @@ inflaton is not evolved self-consistently with the produced fluctuations.
 
 ## Requirements and execution
 
-The notebooks require Wolfram Mathematica and have been tested with
-Mathematica 15. Several calculations use parallel kernels.
-Compatibility with other versions has not been verified.
+The notebooks require Wolfram Mathematica (tested with
+Mathematica 15). Several calculations use parallel kernels.
 
 1. Download or clone the repository.
 2. Select the physical scenario and review its parameters, integration
