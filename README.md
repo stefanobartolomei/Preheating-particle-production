@@ -26,37 +26,65 @@ The notebooks study the spectator dynamics through complementary descriptions ba
 
 ## Scenarios
 
-### Quadratic preheating without expansion in the spectator modes
+The repository is organized by physical scenario. Each scenario folder
+contains its main calculations and supporting numerical checks.
 
-In the current scenario, the homogeneous inflaton evolves in a prescribed matter-dominated background. Expansion is neglected in the spectator-mode dynamics.
+Both scenarios consider a scalar spectator field coupled to an
+oscillating inflaton with a quadratic potential. They differ in the
+treatment of cosmic expansion in the spectator dynamics.
 
-The designation “no expansion” therefore refers specifically to the spectator-mode approximation; expansion is retained in the homogeneous inflaton evolution.
+| Scenario | Treatment of expansion | Availability |
+|---|---|---|
+| Quadratic preheating without expansion in the spectator modes | The homogeneous inflaton evolves in a prescribed matter-dominated background; expansion is neglected in the spectator-mode equations. | Available |
+| Quadratic preheating with expansion in the spectator modes | Expansion is included in the spectator-mode dynamics as well as in the homogeneous background evolution. | Planned |
 
-This scenario includes:
-
-- Inflaton evolution and the transition between resonance regimes.
-- Spectator mode functions, occupation numbers, and effective growth rates.
-- Particle-number and field power spectra.
-- Backreaction estimates used to assess the prescribed-background approximation.
-- Gravitational-wave production and estimates of the present-day GW spectrum.
-- Source spectra for scalar, vector, and tensor metric perturbations.
-- Numerical studies of interpolation order, integration-time cutoff, and GW-spectrum prescriptions.
-
-An extension including expansion in the spectator-mode dynamics is planned as a separate scenario.
+The label “without expansion” refers specifically to the spectator-mode
+approximation, rather than to the entire calculation.
 
 ## Notebook contents
 
-Within the current scenario folder:
+The notebook organization follows a common workflow across scenarios:
+background and spectator evolution, mode-bank generation, spectrum
+calculations, and numerical checks.
+
+The available scenario uses the following layout, which also serves
+as the intended organization for additional scenarios:
 
 | Notebook | Purpose |
-| --- | --- |
-| `Quadratic Preheating.nb` | Main calculation of the background, spectator dynamics, particle spectra, backreaction estimates, and gravitational sources. |
-| `Generate Mode Bank.nb` | Precomputes spectator modes and associated quantities for reuse in the spectrum integrals. |
-| `numerical checks/Interpolation Order Checks.nb` | Compares interpolation orders and their effect on reconstructed modes and GW spectra. |
-| `numerical checks/Time Cutoff Checks.nb` | Examines the dependence of GW and perturbation-source spectra on the final integration time. |
-| `numerical checks/GW Prescription Comparison.nb` | Compares WKB-based subtraction and occupation-number weighting prescriptions for the GW spectrum. |
+|---|---|
+| `Quadratic Preheating.nb` | Main calculation: background evolution, spectator dynamics, occupation numbers, field spectra, backreaction estimates, and gravitational sources. |
+| `Generate Mode Bank.nb` | Generates sampled mode data for reuse in spectrum integrations. |
+| `numerical checks/Interpolation Order Checks.nb` | Examines the sensitivity of reconstructed modes and spectra to interpolation order. |
+| `numerical checks/Time Cutoff Checks.nb` | Examines the dependence of the calculated spectra on the final integration time. |
+| `numerical checks/GW Prescription Comparison.nb` | Compares prescriptions for treating the vacuum contribution to the gravitational-wave spectrum. |
 
-The numerical checks document sensitivity to computational choices. The prescription comparison also examines methodological choices in treating the vacuum contribution.
+The checks assess numerical sensitivity and methodological choices.
+Their parameters and input data must match the scenario being studied.
+Additional notebooks may be included for scenario-specific calculations.
+
+## Requirements and use
+
+The notebooks require Wolfram Mathematica. Several calculations use
+parallel kernels.
+
+1. Select the scenario folder.
+2. Review its physical parameters, integration limits, and numerical settings.
+3. Generate the required mode bank using `Generate Mode Bank.nb`.
+4. Evaluate the main notebook in order, loading the corresponding bank
+   where indicated.
+5. Run the numerical checks using consistent parameters and input paths.
+
+Mode banks and other generated `.mx` files belong to a specific
+calculation. Reuse them only when their physical assumptions, parameters,
+sampling grids, and numerical conventions match the intended calculation.
+
+When changing these settings, regenerate the affected data. Cached
+spectrum results must also be recomputed when their inputs or calculation
+prescription change.
+
+Backreaction estimates diagnose the validity of the prescribed-background
+approximation; they do not constitute a self-consistent evolution of the
+background coupled to the produced fluctuations.
 
 ## Requirements and execution
 
