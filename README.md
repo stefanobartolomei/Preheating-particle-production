@@ -58,19 +58,6 @@ Within the current scenario folder:
 
 The numerical checks document sensitivity to computational choices. The prescription comparison also examines methodological choices in treating the vacuum contribution.
 
-## Requirements and use
-
-The notebooks require Wolfram Mathematica. Several calculations use parallel kernels.
-
-1. Review the physical parameters, integration limits, and numerical settings in the relevant notebooks.
-2. Generate the mode bank required by the calculation using `Generate Mode Bank.nb`.
-3. Evaluate the main notebook in order, loading the appropriate bank where indicated.
-4. Run the numerical checks with matching background parameters, bank contents, and file paths.
-
-Generated `.mx` files are computational caches. Regenerate the relevant data when changing parameters, sampling grids, or subtraction prescriptions.
-
-The backreaction calculations are diagnostic estimates; the homogeneous inflaton is not evolved self-consistently with the produced fluctuations.
-
 ## Requirements and execution
 
 The notebooks require Wolfram Mathematica. Several calculations use
@@ -110,17 +97,6 @@ integration-time cutoff, and GW-spectrum prescriptions.
 Before running a check, confirm that its bank-loading path points to
 the generated bank and that the bank covers the required momentum
 and time ranges.
-
-### Generated data
-
-Some sections load previously saved `.mx` results when those files
-exist. After changing a calculation, move aside its affected cache
-files before rerunning, so that older results are not silently reused.
-
-Regenerate the mode bank when changing the background, mode equations,
-initial conditions, or sampling grids. Changes only to subsequent
-spectrum calculations may require recomputing those results without
-regenerating the bank.
 
 ## Related work
 
