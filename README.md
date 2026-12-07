@@ -4,10 +4,10 @@
 
 We investigate particle production and gravitational sources during
 post-inflationary preheating, considering a scalar spectator field
-$\chi$ coupled to an oscillating inflaton $\phi$ through the potential
+$\chi$ coupled to an oscillating inflaton $\phi$ through the interaction
 
 $$
-V(\phi,\chi)=\frac12 m_\phi^2\phi^2+\frac12 g^2\phi^2\chi^2.
+V_{\mathrm{int}}(\phi,\chi)=\frac12 g^2\phi^2\chi^2.
 $$
 
 The oscillating background drives nonadiabatic evolution and parametric
@@ -41,60 +41,15 @@ scenario, with numerical checks accompanying the main calculations.
 
 | Scenario | Description | Status |
 |---|---|---|
-| Quadratic preheating without expansion in the spectator modes | The homogeneous inflaton evolves in a prescribed matter-dominated background. Expansion is neglected in the spectator-mode equations. | Available |
+| [Quadratic preheating without expansion in the spectator modes](./Quadratic%20Preheating%20no%20expansion/) | The homogeneous inflaton evolves in a prescribed matter-dominated background. Expansion is neglected in the spectator-mode equations. | Available |
 | Quadratic preheating with expansion in the spectator modes | Expansion is included in the spectator-mode dynamics as well as in the homogeneous background evolution. | Planned |
 
 The designation “without expansion” refers specifically to the
 spectator-mode approximation. Expansion is retained in the homogeneous
 inflaton evolution.
 
-### Notebook organization
-
-The available scenario is contained in
-`Quadratic Preheating no expansion/`.
-Its notebook layout also provides the intended organization for
-additional scenarios.
-
-| Notebook | Contents |
-|---|---|
-| `Quadratic Preheating.nb` | Background evolution, spectator dynamics, occupation numbers, field spectra, effective growth rates, backreaction estimates, and gravitational sources. |
-| `Generate Mode Bank.nb` | Generation of sampled spectator modes and associated quantities for reuse in spectrum integrations. |
-| `numerical checks/Interpolation Order Checks.nb` | Sensitivity of reconstructed modes and calculated spectra to interpolation order. |
-| `numerical checks/Time Cutoff Checks.nb` | Dependence of gravitational-wave and perturbation-source spectra on the final integration time. |
-| `numerical checks/GW Prescription Comparison.nb` | Comparison of WKB-based subtraction and occupation-number weighting prescriptions for gravitational-wave spectra. |
-
-The numerical checks document sensitivity to computational choices.
-The prescription comparison additionally examines methodological
-differences in the treatment of vacuum contributions.
-
 Backreaction calculations are diagnostic estimates: the homogeneous
 inflaton is not evolved self-consistently with the produced fluctuations.
-
-## Getting started
-
-The notebooks require Wolfram Mathematica (tested with
-Mathematica 15). Several calculations use parallel kernels.
-
-1. Download or clone the repository.
-2. Select the physical scenario and review its parameters, integration
-   limits, sampling grids, and solver settings.
-3. Evaluate `Generate Mode Bank.nb` to generate the required mode bank.
-4. Open `Quadratic Preheating.nb` in a fresh kernel and evaluate its
-   sections in order, loading the corresponding bank where indicated.
-5. Run the numerical checks with matching parameters and input data.
-
-Check the bank-loading paths before execution, particularly for
-notebooks inside `numerical checks/`. The bank must cover the momentum
-and time ranges required by the selected calculation.
-
-Generated `.mx` files are computational caches. Some sections reuse
-saved results when these files exist. After changing physical parameters,
-numerical settings, or calculation prescriptions, move aside the
-affected caches and recompute the corresponding results.
-
-Regenerate the mode bank when changing the background, mode equations,
-initial conditions, or bank sampling grids. Bank generation and
-spectrum integrations can be computationally expensive.
 
 ## Related work
 
