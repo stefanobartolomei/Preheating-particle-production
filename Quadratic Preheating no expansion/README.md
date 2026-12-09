@@ -45,22 +45,12 @@ The mode bank allows the numerical solutions of the spectator-mode
 equations to be reused in subsequent calculations, reducing the
 computational cost of spectrum integrations.
 
-## Numerical checks
+## Checks and analysis
 
-The `numerical checks/` folder contains complementary notebooks
-investigating the sensitivity of the results to numerical settings
-and computational prescriptions.
-
-| Notebook | Contents |
-|---|---|
-| `Interpolation Order Checks.nb` | Sensitivity of reconstructed modes and calculated spectra to interpolation order. |
-| `Time Cutoff Checks.nb` | Dependence of gravitational-wave and perturbation-source spectra on the final integration time. |
-| `GW Prescription Comparison.nb` | Comparison of WKB-based subtraction and occupation-number weighting prescriptions for gravitational-wave spectra. |
-
-The first two notebooks investigate the numerical convergence and
-stability of the results. The prescription comparison additionally
-examines methodological differences in the treatment of vacuum
-contributions.
+Complementary studies of numerical convergence, vacuum-subtraction
+prescriptions, and spectator particle production are contained in the
+[checks and analysis](./checks%20and%20analysis/) folder, together with
+quantitative error estimates and dedicated documentation.
 
 ## Getting started
 
