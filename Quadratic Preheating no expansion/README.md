@@ -66,7 +66,7 @@ Mathematica 15). Several calculations use parallel kernels.
 5. Run the numerical checks with matching parameters and input data.
 
 Check the bank-loading paths before execution, particularly for
-notebooks inside `numerical checks/`. The bank must cover the momentum
+notebooks inside `checks-and-analysis/`. The bank must cover the momentum
 and time ranges required by the selected calculation.
 
 Generated `.mx` files are computational caches. Some sections reuse
