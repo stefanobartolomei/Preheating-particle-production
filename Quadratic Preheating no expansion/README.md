@@ -49,7 +49,7 @@ computational cost of spectrum integrations.
 
 Complementary studies of numerical convergence, vacuum-subtraction
 prescriptions, and spectator particle production are contained in the
-[checks and analysis](./checks%20and%20analysis/) folder, together with
+[checks-and-analysis](./checks-and-analysis/) folder, together with
 quantitative error estimates and dedicated documentation.
 
 ## Getting started
